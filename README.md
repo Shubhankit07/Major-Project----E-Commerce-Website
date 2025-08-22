@@ -24,5 +24,13 @@ The project is inspired by modern online shopping platforms and provides feature
 
 ---
 
-## 📂 Project Structure
+📌 Future Enhancements
+
+✅ Backend Integration (Node.js, Express, MongoDB)
+
+✅ User Authentication (Login/Signup)
+
+✅ Payment Gateway Integration
+
+✅ Wishlist & Order History
 
